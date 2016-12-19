@@ -31,6 +31,8 @@ MzZqya2qVHENSik12QIDAQAB
 这个时候会下载一个 yhtSK.pem 的文件，把这个文件放到项目里，做为云合同的公钥。
 ![支付宝的RSA秘钥生成工具](./images/dowmloadYHTSK.png)
 
+** 每次重新上传了公钥之后都要重新在这里下载云合同的公钥 **
+
 # 配置私钥
 
 回到刚才的秘钥的文件目录，找到```rsa_private_key_pkcs8.pem```这个文件，讲道理这个文件格式是长这样的
