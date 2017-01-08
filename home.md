@@ -1,4 +1,4 @@
-# java SDK 接入快速上手
+# 准备
 
 首先，要有一定的 Java 基础
 然后，使用 Maven 或者 Gradle
